@@ -24,20 +24,32 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "name": "Scorepad.uk",
-  "url": "https://scorepad.uk/",
-  "description": "Free scorekeeper for board and card games. Running totals, round-by-round tables, and life-total countdowns, with live score sync across everyone's phones.",
-  "applicationCategory": "GameApplication",
-  "operatingSystem": "Any (web-based)",
-  "browserRequirements": "Requires JavaScript",
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "featureList": [
-    "Running score and round-by-round scoring",
-    "Category-table presets for Wingspan, Wyrmspan, and Yahtzee",
-    "Life-total countdown for Star Realms and Yu-Gi-Oh",
-    "Live score sync across devices via a share code or QR code",
-    "Works offline, installable as an app"
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Scorepad.uk",
+      "url": "https://scorepad.uk/",
+      "description": "Free scorekeeper for board and card games. Running totals, round-by-round tables, and life-total countdowns, with live score sync across everyone's phones.",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Any (web-based)",
+      "browserRequirements": "Requires JavaScript",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "featureList": [
+        "Running score and round-by-round scoring",
+        "Category-table presets for Wingspan, Wyrmspan, and Yahtzee",
+        "Life-total countdown for Star Realms and Yu-Gi-Oh",
+        "Live score sync across devices via a share code or QR code",
+        "Works offline, installable as an app"
+      ],
+      "author": { "@id": "https://scorepad.uk/#publisher" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://scorepad.uk/#publisher",
+      "name": "Faelyn Aegolor",
+      "url": "https://scorepad.uk/",
+      "sameAs": ["https://sofaparty.games/", "https://ko-fi.com/faelynaegolor"]
+    }
   ]
 }
 </script>
@@ -786,6 +798,7 @@
   <footer>
     <div class="warn" id="warn">Heads up: storage is blocked here, so scores won't be saved between visits. Once deployed to your own site, saving works normally.</div>
     Saved on this device only · works offline
+    <div class="support-line">Also by me: <a class="footer-link" href="https://sofaparty.games/" target="_blank" rel="noopener noreferrer">Sofa Party</a> &mdash; free party games for the telly, phones as controllers.</div>
     <div class="support-line">Enjoying it? <a class="footer-link" href="https://ko-fi.com/faelynaegolor" target="_blank" rel="noopener noreferrer">Support Scorepad on Ko-fi</a></div>
   </footer>
 </div>
